@@ -11,7 +11,7 @@
       
       
       
-        <link rel="prev" href="../../first-day/">
+        <link rel="prev" href="../../projects/release/">
       
       
         <link rel="next" href="../plan/">
@@ -229,17 +229,20 @@
   
   
   
-    <li class="md-tabs__item">
-      <a href="../../first-day/" class="md-tabs__link">
-        
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../projects/join/" class="md-tabs__link">
+          
   
   
     
   
-  Первый день
+  Проекты
 
-      </a>
-    </li>
+        </a>
+      </li>
+    
   
 
       
@@ -264,6 +267,25 @@
         </a>
       </li>
     
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../first-day/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Разминка
+
+      </a>
+    </li>
   
 
       
@@ -333,15 +355,75 @@
   
   
   
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проекты
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Проекты
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="../../first-day/" class="md-nav__link">
+      <a href="../../projects/join/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Первый день
+    Войти в идущий
   
 
     
@@ -350,6 +432,70 @@
   
 
       </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../projects/new/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Начать новый
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../projects/release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Выпустить
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
     </li>
   
 
@@ -364,6 +510,8 @@
   
     
     
+      
+        
       
         
       
@@ -483,9 +631,64 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../journal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Журнал
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../first-day/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Разминка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -532,6 +735,7 @@
 <li>Скопируйте текст ниже в файл <code>AGENTS.md</code>.</li>
 <li>Замените всё в угловых скобках <code>&lt;…&gt;</code> и удалите разделы, которые вам не нужны.</li>
 <li>Проверьте, что ИИ видит файл: спросите в новом чате, какие правила проекта он знает. Некоторым программам нужен файл с другим именем. Тогда напишите в нём одну строку со ссылкой на <code>AGENTS.md</code>, а правила не копируйте.</li>
+<li>Заведите <a href="../journal/">журнал</a> решений и ошибок: шаблон на него ссылается.</li>
 <li>Дополняйте файл после ошибок. Новое правило появляется, когда что-то пошло не так, и рядом пишется причина.</li>
 </ol>
 <p>Держите файл коротким, на одну-две страницы: длинные правила хуже соблюдаются. Паролей, ключей и личных данных в нём быть не должно.</p>
@@ -590,8 +794,9 @@
 
 ## Записи
 
-- Решение, которое повлияет на будущую работу: дата, что решили, почему.
-- Ошибка: что случилось, причина, как исправлено.
+- Перед задачей прочитай `&lt;docs/decisions.md&gt;` и `&lt;docs/mistakes.md&gt;`.
+- Решение, которое повлияет на будущую работу, запиши в первый файл: дата, что решили, почему.
+- Ошибку запиши во второй: что случилось, причина, как исправлено, как поймать в следующий раз.
 - По окончании задачи впиши в план итог и время.
 </code></pre>
 
