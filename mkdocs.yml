@@ -54,6 +54,7 @@ nav:
   - Проекты:
       - Войти в идущий: projects/join.md
       - Начать новый: projects/new.md
+      - Сколько нужно тестов: projects/tests.md
       - Выпустить: projects/release.md
   - Шаблоны:
       - AGENTS.md: starter/agents.md
