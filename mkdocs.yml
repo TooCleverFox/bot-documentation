@@ -58,7 +58,9 @@ nav:
       - Сколько нужно тестов: projects/tests.md
       - Выпустить: projects/release.md
       - Узнать, что сломалось: projects/monitoring.md
-  - Приёмы: tips.md
+  - Работа с ИИ:
+      - Приёмы: tips.md
+      - Экономия токенов: tokens.md
   - Шаблоны:
       - AGENTS.md: starter/agents.md
       - План: starter/plan.md
