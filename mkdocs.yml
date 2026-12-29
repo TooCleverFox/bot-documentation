@@ -51,7 +51,12 @@ exclude_docs: |
 
 nav:
   - Главная: index.md
-  - Первый день: first-day.md
+  - Проекты:
+      - Войти в идущий: projects/join.md
+      - Начать новый: projects/new.md
+      - Выпустить: projects/release.md
   - Шаблоны:
       - AGENTS.md: starter/agents.md
       - План: starter/plan.md
+      - Журнал: starter/journal.md
+  - Разминка: first-day.md
