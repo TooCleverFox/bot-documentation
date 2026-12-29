@@ -1,6 +1,5 @@
-
-site_name: Discount Bot Documentation
-site_description: Technical documentation of Discount Bot
+site_name: Как мы работаем с ИИ
+site_description: Руководство и шаблоны для проектов с ИИ-помощниками
 
 theme:
   name: material
@@ -32,6 +31,9 @@ theme:
 
 markdown_extensions:
   - tables
+  - fenced_code
+  - attr_list
+  - pymdownx.tasklist
   - toc:
       permalink: true
 
@@ -48,17 +50,15 @@ plugins:
   - search
   - table-reader
 
+# Прежняя документация Discount Bot: файлы лежат в репозитории, на сайт не попадают.
+exclude_docs: |
+  01-product/
+  04-database/
+  05-knowledge-base/
+
 nav:
   - Главная: index.md
-
-  - Продукт:
-      - Обзор: 01-product/overview.md
-
-  - База данных:
-      - Модель данных: 04-database/data-model.md
-
-  - База знаний:
-      - Поставщики:
-          - Диаграмма Ганта: 05-knowledge-base/suppliers/gantt-chart.md
-      - Закупки:
-          - План event-маркетинга: 05-knowledge-base/procurement/plan-event.md
+  - Первый день: first-day.md
+  - Шаблоны:
+      - AGENTS.md: starter/agents.md
+      - План: starter/plan.md
