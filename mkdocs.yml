@@ -37,24 +37,17 @@ markdown_extensions:
   - toc:
       permalink: true
 
-extra_javascript:
-  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
-  - javascripts/tablesort.js
-  - javascripts/table-filter.js
-  - javascripts/table-scroll.js
-
-extra_css:
-  - stylesheets/extra.css
-
 plugins:
   - search
   - table-reader
 
-# Прежняя документация Discount Bot: файлы лежат в репозитории, на сайт не попадают.
+# Прежняя документация Discount Bot и её оформление таблиц: файлы лежат в репозитории, на сайт не попадают.
 exclude_docs: |
-  01-product/
-  04-database/
-  05-knowledge-base/
+  /javascripts/
+  /stylesheets/
+  /01-product/
+  /04-database/
+  /05-knowledge-base/
 
 nav:
   - Главная: index.md
